@@ -4,10 +4,10 @@ Module 01 - Tech Journal - Lab 1
 
 "Any commands or instructions that you found useful and will need to use again in the future."
 The commands that I would like to save are: 
--ping
--ipconfig
--nslookup
--tracert
+"ping"
+"ipconfig"
+"nslookup"
+"tracert"
 "Any problems you ran into during the lab, and what troubleshooting steps you took to fix them."
 I did run into trouble getting screenshots so I used the snip tool instead to show what was in my command prompt.
 
