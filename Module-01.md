@@ -38,8 +38,9 @@ tracert: To use the tracert command you need to first open the command prompt. T
 
 nslookup: The nslookup command is used the same as the other commands. Basically you just open the command prompt and then type in “nslookup”. After this you leave a space. Then you type in the address of the site you are wanting to lookup. An example of the command could be “nslookup www.ebay.com”
 
-Document how you open a command prompt on Windows.
- First I click on my search area in the bottom left corner of my screen in the task bar.
+"Document how you open a command prompt on Windows."
+
+First I click on my search area in the bottom left corner of my screen in the task bar.
 
 Then it is in my search area and I can just click on the “Command Prompt” 
 
