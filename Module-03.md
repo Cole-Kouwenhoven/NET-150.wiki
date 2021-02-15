@@ -20,5 +20,5 @@ You can sort by the different protocols by clicking on the column titled “Prot
 Any issues you ran into and how they were resolved:
 I had to look for a new website to try and get an ARP request because the yahoo.com information was saved on my router so it did not need to send a request because I had been on that site before. I chose to just find a site that I had not been on before like “dhgate.com” and it fixed the problem I had.
 
-Make sure to reflect on this exercise as well.
+Make sure to reflect on this exercise as well:
 In this exercise I was able to experiment with ARP broadcasts, requests, and replies. I was able to use Wireshark to capture these ARP protocol broadcasts, requests, and replies. I then looked at the information inside of both the request and reply to find the information like sender and receiver addresses and the actual messages sent in each. I used the Admin Command Prompt in this lab as well to do the ping, ipconfig /all, arp -a, and arp -d commands. The arp -a command is used to show your ARP cache and the arp -d command is used to delete your ARP cache. I had a lot of fun with experimenting with this lab and I was able to learn a lot about how to locate the ARP protocol in Wireshark.
