@@ -1,1 +1,11 @@
 Module 04
+
+## Tech Journal For Lab 4-1 Simple Routing Lab
+### "How do you set the gateway address on a workstation in Packet Tracer?"
+To set the gateway address on a workstation in Packet Tracer you need to first click on the workstation. Then you click on the tab titled Config. Next click on the settings subcategory under the Config tab. After that on the right you will see the input area with the name Gateway. This area is where you then enter the address and set the gateway for your workstation.
+### "How do you set the IP and subnet mask on different interfaces of a multilayer switch?"
+To set the IP and subnet mask on different interfaces of the multilayer switch you first need to click on the multilayer switch. Next you need to click on the interface FastEthernet0/1 or whatever one you connected your device to. Next it will pop up the menu that has an entry area for the IP Configuration. This holds the entry areas for the IP Address, and the Subnet Mask. Next you should enter in the IP Address of the device you want to connect. To do this you need to type in the IP address into the IP Address area in this IP Configuration section. After this the subnet mask is the only other thing that needs to be entered. It automatically will fill in, but you can change it if you would like to. (Note: each of the ip addresses should be different for every interface because they are all connected to different devices.)
+### "How do you enter simulation mode in Packet Tracer?"
+To enter the simulation mode on Packet Tracer you need to open up your packet tracer. Next you need to look in the bottom right corner of your screen on Packet Tracer. You will see the Realtime and Simulation buttons. You can click on the Simulation button and it will open the simulation mode.
+### "How do you set which types of packets you want to see in Simulation Mode?"
+To set the type of packet(s) you want to see in simulation mode you can click on the Show All / None button at the bottom of the simulation screen window. Next you click on the Edit Filters button right next to the Show All / None button. Next the window shows up that allows you to set the type of packets you want to see in the simulation. You can just click to select the type of packets you want. Then close the selection window and your selection will be there in the simulation window. 
