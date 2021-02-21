@@ -9,3 +9,14 @@ To set the IP and subnet mask on different interfaces of the multilayer switch y
 To enter the simulation mode on Packet Tracer you need to open up your packet tracer. Next you need to look in the bottom right corner of your screen on Packet Tracer. You will see the Realtime and Simulation buttons. You can click on the Simulation button and it will open the simulation mode.
 ### "How do you set which types of packets you want to see in Simulation Mode?"
 To set the type of packet(s) you want to see in simulation mode you can click on the Show All / None button at the bottom of the simulation screen window. Next you click on the Edit Filters button right next to the Show All / None button. Next the window shows up that allows you to set the type of packets you want to see in the simulation. You can just click to select the type of packets you want. Then close the selection window and your selection will be there in the simulation window. 
+
+
+## Tech journal for Lab 4-2 Observing ARP in Packet Tracer
+### How to get into the Switch CLI command line interface? 
+Click on the switch and then click on the tab titled CLI. After you click on CLI you will see the command line interface. You can type in the commands listed below to help find information like the mac address table of the switch.
+### CISCO CLI / Console Commands learned so far:
+```enable``` command allows you to switch to the administrator section of the switch.
+```show mac-address-table``` command will display your switch’s MAC address table when typed into the console of your switch.
+### Other interesting information:
+An example of four different addresses on the same network could be 10.10.10.X. So you could have it be like 10.10.10.100 or 10.10.10.101 as an IP address. This could be useful in the future if you need to know what IP addresses on the same network could look like.
+
