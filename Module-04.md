@@ -20,3 +20,14 @@ Click on the switch and then click on the tab titled CLI. After you click on CLI
 ### Other interesting information:
 An example of four different addresses on the same network could be 10.10.10.X. So you could have it be like 10.10.10.100 or 10.10.10.101 as an IP address. This could be useful in the future if you need to know what IP addresses on the same network could look like.
 
+
+## Tech Journal Entry for Lab 4-3 Simple 2-Network Packet Tracer Lab
+Tips and tricks: 
+### Saving NVRAM:
+To save the NVRAM on your router you can click your router and then click the Config tab and then go to the global settings. Next you can see the NVRAM section and you can click on the “Save” button. 
+### Powering Off Router:
+To power off a router you can click on the router and then click the “Physical” tab. Next you can click on the power button (the one that has the I / O on it and has a green dot). This will turn the router off.
+### Finding PDU Info:
+To find the PDU information in the simulation area you can click on the ICMP packet. Then you can click on the PDU Details for either the Inbound or Outbound information. In the PDU details you can see the sending and receiving MAC addresses. 
+
+
