@@ -1,4 +1,4 @@
-# ## Module 01 - Tech Journal - Lab 1 
+# Module 01 - Tech Journal - Lab 1 
 ## "A brief (one sentence) summary describing what you did in the lab."
 - In the lab 1 Network Connectivity Testing, I experimented with the command prompt. I used many different commands to find out information like IP addresses and also if my computer can communicate with other computers.
 
