@@ -1,6 +1,7 @@
 Module 03
 
-## Tech Journal
+## Tech Journal - Lab 3-1 - ARP Observation
+
 ## How to open an Admin Command Prompt:
 
 In order to open the Admin Command Prompt you first need to go into the search bar on your start area. Next you need to search in that area and type in “Command Prompt”. The command prompt will pop up and you can right click on it. It will then open the little menu that says “Run as administrator”. You click on that button and then it will open the admin command prompt.
