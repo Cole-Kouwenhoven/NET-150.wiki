@@ -21,6 +21,9 @@ Next you can click on the response or reply row to see more information about th
 ## How to open Wireshark on your computer: 
 To open Wireshark you need to click on the shark fin icon on your computer called "Wireshark". Then you will be ready to go!
 
+## Issues encountered along the way and how it was solved:
+I had some issues figuring out what wires to use to connect my devices together. I ended up searching on google to find out that copper straight-through cable could be used to connect up the devices. Also you can use the lightning bolt in the connections area to auto connect them.
+
 
 
 
