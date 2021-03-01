@@ -30,4 +30,5 @@ To power off a router you can click on the router and then click the “Physical
 ### Finding PDU Info:
 To find the PDU information in the simulation area you can click on the ICMP packet. Then you can click on the PDU Details for either the Inbound or Outbound information. In the PDU details you can see the sending and receiving MAC addresses. 
 
-
+## Issues this week that might have been encountered and how they were solved:
+I was having trouble connecting my router to the rest of the network so I clicked on the router and made sure that the configuration was correct for the IP's. I also looked to see if each of the ports actually were turned on. It turns out that you need to actually turn each port on for the router to work correctly.
