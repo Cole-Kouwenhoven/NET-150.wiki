@@ -1,6 +1,6 @@
 Module 02
 
-## Tech Journal:
+## Tech Journal - Lab 2-1 - Small LAN in Packet Tracer:
 ## How to configure a PC in Packet Tracer:
 To configure the PC in Packet Tracer you first need to click on the PC that you have in your network. Then you click on the “Config” tab and look for the button titled “FastEthernet0” it is here where you can see your MAC address and you can type in your IPv4 and or IPv6 addresses. 
 
@@ -9,6 +9,8 @@ You connect a PC to a switch in Packet Tracer by using the cable. You can use th
 
 ## Using basic commands on a PC in Packet Tracer:
 To use the basic commands on a PC in Packet Tracer you need to click on the PC. Next you click on the “Desktop” tab. Then you are able to click on the button that says “Command Prompt” button. After you click on that button, then it will open the command prompt and you can run the commands that you want.
+
+## Tech Journal - Lab 2-2 - Observing LAN Activity
 
 ## How to capture a ping with Wireshark: 
 First you need to open up your command prompt on your computer. Then open up Wireshark and then start a new capture. Next quickly ping the address you would like and wait until you get the responses. After you get the responses you can stop Wireshark. Next sort by the protocol by clicking on the “Protocol” button and you will see that everything is now sorted. Now you can just look through and find the ICMP protocol section. It would be here that you would find any of the captured responses and replies. 
