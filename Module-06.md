@@ -20,6 +20,10 @@ The host ID would be 10010001 or 145
 ## The Broadcast IP:
 192.168.0.255
 
+# Lab 6-1 - Subnetting Charts
+## My Competed Chart: https://docs.google.com/spreadsheets/d/1ReqBO1JsAzXoTPVp1950CjGcRGu7kJnWPoK4egkkh7s/edit#gid=0
+- Note: This chart is on my other school account.
+
 # Lab 6-2 - Classful Subnetting - Packet Tracer
 ## Difficulties encountered:
 I encountered some difficulty during this lab because I could not figure out what was causing the error message when I was making the connection from Foster to Skiff networks. I checked the layers of the OSI model to make sure that I was not missing anything, but I was still not able to figure out what the issue was. I looked up the error message online and I learned that the overlapping means that it thinks that the IP addresses are on the same network. I went back through every single IP address to make sure that it was correct and I also made sure that the subnet masks for each were set to 255.255.255.192. I also re-watched the video that was provided for us explaining how to set up a similar bunch of networks. I could not find out why everything else worked fine except for this one connection.
