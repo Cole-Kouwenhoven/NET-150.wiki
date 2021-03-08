@@ -1,4 +1,25 @@
 Module 06
+# Class Activity 6.1 - Useful information
+IP address: 192.168.0.145
+Subnet Mask: 255.255.255.0
+## The binary representation of your IP Address:
+11000000 10100100 00000000 10010001
+## The binary representation of your Network Mask:
+11111111 11111111 11111111 00000000
+## The CIDR/Slash Representation of your Network Mask:
+It would be 192.168.0.145/24
+## The Network ID
+11000000 10100100 00000000 00000000
+So it is 192.168.0.0
+## The Host ID:
+The host ID would be 10010001 or 145
+## The First Usable Host IP in my Network:
+192.168.0.1
+## The Last Usable Host IP in my Network:
+192.168.0.254
+## The Broadcast IP:
+192.168.0.255
+
 # Lab 6-2 - Classful Subnetting - Packet Tracer
 ## Difficulties encountered:
 I encountered some difficulty during this lab because I could not figure out what was causing the error message when I was making the connection from Foster to Skiff networks. I checked the layers of the OSI model to make sure that I was not missing anything, but I was still not able to figure out what the issue was. I looked up the error message online and I learned that the overlapping means that it thinks that the IP addresses are on the same network. I went back through every single IP address to make sure that it was correct and I also made sure that the subnet masks for each were set to 255.255.255.192. I also re-watched the video that was provided for us explaining how to set up a similar bunch of networks. I could not find out why everything else worked fine except for this one connection.
