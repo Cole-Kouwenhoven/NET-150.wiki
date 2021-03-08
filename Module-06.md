@@ -21,8 +21,11 @@ The host ID would be 10010001 or 145
 192.168.0.255
 
 # Lab 6-1 - Subnetting Charts
-## My Competed Chart: https://docs.google.com/spreadsheets/d/1ReqBO1JsAzXoTPVp1950CjGcRGu7kJnWPoK4egkkh7s/edit#gid=0
+## My Competed Chart: 
+https://docs.google.com/spreadsheets/d/1ReqBO1JsAzXoTPVp1950CjGcRGu7kJnWPoK4egkkh7s/edit#gid=0
 - Note: This chart is on my other school account.
+## Lab Notes:
+I think that this lab went really well. I was able to follow the video and create my own chart. I think that by having the knowledge of how to make a chart, I can be prepared when I need to do more Classful subnetting. I did not have any real difficulties with this lab.
 
 # Lab 6-2 - Classful Subnetting - Packet Tracer
 ## Difficulties encountered:
