@@ -1,5 +1,5 @@
 Module 06
-# Class Activity 6.1 - Useful information
+# Class Activity 6.1 - Useful information 
 IP address: 192.168.0.145
 Subnet Mask: 255.255.255.0
 ## The binary representation of your IP Address:
