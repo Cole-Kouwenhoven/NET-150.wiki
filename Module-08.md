@@ -3,7 +3,7 @@ Module 08
 ## **Lab 8-1: Tracing Routes Extra Credit:**
 Using Tracert you can see information about the path that the packets of data take to get to their destination and also the amount of time each hop takes and the total time it takes. Information about different hops is also displayed. 
 
-Command example to use: _tracert www.google.com _
+Command example to use: tracert www.google.com
 This command above can be used in the command prompt.
 
 Why tracert is useful: Tracert can be used to identify problems with a route taken by packets by seeing at what point the packets of data fail to reach their destination.
