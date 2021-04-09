@@ -12,3 +12,9 @@ Also each router from the source to the destination of the packets are known as 
 
 
 ## **Assignment 8-2 - Chapters 5 and 6 Review Extra Credit:**
+This assignment was a quiz. 
+I got 2 wrong on this quiz so I will list them out so I know the correct answers
+##Question: Which TCP-IP Protocol is responsible for defining the unique address of the source and destination hosts and routing the packets correctly? 
+- The answer to this question is Internet Protocol.
+## Question: What type of address is used by the Network Interface Layer in TCP-IP?
+- The answer to this question is MAC address.
