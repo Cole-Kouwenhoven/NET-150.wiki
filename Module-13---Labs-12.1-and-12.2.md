@@ -5,7 +5,8 @@ I was able to access my router configuration web page. I was able to use this co
 
 ## LAB 12-2- Building a WLAN in Packet Tracer Tech Journal: (Images / Screenshots For Some Notes Did Not Load So They are In Lab Still)
 ### Challenges During Lab
-### Laptop Setup for wireless: Configuring the laptops was one issue that I ran into because I did not change out the default module with the wireless Linksys-WPC300N module for each of the three laptops. I first needed to turn the laptop off, and then I was able to remove the default module and select and add the new module that allowed me to then connect wirelessly. 
+### Laptop Setup for wireless: 
+Configuring the laptops was one issue that I ran into because I did not change out the default module with the wireless Linksys-WPC300N module for each of the three laptops. I first needed to turn the laptop off, and then I was able to remove the default module and select and add the new module that allowed me to then connect wirelessly. 
 
 Above is a screenshot of me having changed the laptop to have a WPC300 module instead of the default one. This had to be done on all three of the laptops. (Did not load - On document though)
 
