@@ -6,13 +6,13 @@ Eliminating The possible causes
 Formulating Your hypothesis
 Testing Your hypothesis
 Solving Your problem
-## These are all the different approaches you can take:**
+## These are all the different approaches you can take:
 The "top-down" approach
 The "bottom-up" approach
 The "divide-and-conquer" approach
 The "follow-the-path" approach
 The "spot-the-differences" approach
-## Troubles Encountered + Notes:**
+## Troubles Encountered + Notes:
 ### For Challenge 1:
 I almost passed right over this small error of not entering the default gateway so I think I need to slow down next time. I ended up going through all of the layers and then had to go through it a second time before I found the Skiff laptop error. I think that as far as the choices of the different methods go that I did choose the best option in this case. I could have done the spot-the-difference approach with the two different laptops because I had one that worked for pinging the router and one that did not so I think that I could have found the problem a little bit sooner if I used that approach.
 ### For Challenge 2:
